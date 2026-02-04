@@ -1,0 +1,7 @@
+dataset,session_id,speaker_id,input_path,output_path,duration_sec,sample_rate,rms,peak,clipping_ratio,status,error_message
+AMI,TEST_SESSION,mix,data/v1/raw/ami/example_raw.wav,data/v1/processed/normalized_audio/ami/TEST_SESSION/mix.wav,146.3666875,16000,0.0941212102738686,0.967803955078125,0.0,ok,
+AMI,ES2002a,mix,../../data/v1/raw/ami/ES2002a/ES2002a.Mix-Headset.wav,../../data/v1/processed/normalized_audio/ami/ES2002a/mix.wav,1272.64,16000,0.0075366257694686,0.704925537109375,0.0,ok,
+AMI,ES2002a,S0,../../data/v1/raw/ami/ES2002a/ES2002a.Headset-0.wav,../../data/v1/processed/normalized_audio/ami/ES2002a/S0.wav,1272.64,16000,0.0008651481043821,0.16717529296875,0.0,ok,
+AMI,ES2002a,S1,../../data/v1/raw/ami/ES2002a/ES2002a.Headset-1.wav,../../data/v1/processed/normalized_audio/ami/ES2002a/S1.wav,1272.64,16000,0.0082385424593776,0.881195068359375,0.0,ok,
+AMI,ES2002a,S2,../../data/v1/raw/ami/ES2002a/ES2002a.Headset-2.wav,../../data/v1/processed/normalized_audio/ami/ES2002a/S2.wav,1272.64,16000,0.001631222548442,0.138702392578125,0.0,ok,
+AMI,ES2002a,S3,../../data/v1/raw/ami/ES2002a/ES2002a.Headset-3.wav,../../data/v1/processed/normalized_audio/ami/ES2002a/S3.wav,1272.64,16000,0.004231711010936102,0.66033935546875,0.0,ok,
